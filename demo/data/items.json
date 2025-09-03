@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ML123456789",
+    "name": "Smartphone XYZ",
+    "description": "A high-performance smartphone with a 6.5-inch display and 128GB of storage.",
+    "price": 799.99,
+    "brand": "TechCorp",
+    "category": "Electronics"
+  },
+  {
+    "id": "ML987654321",
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling headphones with a 24-hour battery life and a comfortable over-ear design.",
+    "price": 199.50,
+    "brand": "AudioPro",
+    "category": "Electronics"
+  },
+  {
+    "id": "ML555555555",
+    "name": "Ergonomic Office Chair",
+    "description": "Adjustable chair with lumbar support, perfect for long hours of work or gaming.",
+    "price": 250.00,
+    "brand": "ComfySeats",
+    "category": "Furniture"
+  }
+]

@@ -1,0 +1,64 @@
+openapi: 3.1.0
+info:
+  title: OpenAPI definition
+  version: v0
+servers:
+  - url: http://localhost:8080
+    description: Generated server url
+tags:
+  - name: Items
+    description: Manage items in the catalog
+paths:
+  /api/items/{id}:
+    get:
+      tags:
+        - Items
+      summary: Get item by ID
+      description: Returns one item if it exists
+      operationId: getItemById
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/Item"
+  /api/items/AllItems:
+    get:
+      tags:
+        - Items
+      summary: Get all items
+      description: Returns the full list of items
+      operationId: getAllItems
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Item"
+components:
+  schemas:
+    Item:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        description:
+          type: string
+        price:
+          type: string
+        brand:
+          type: string
+        category:
+          type: string
