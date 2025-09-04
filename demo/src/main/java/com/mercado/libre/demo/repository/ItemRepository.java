@@ -22,7 +22,8 @@ public class ItemRepository {
         if (!file.exists()) {
             return List.of();
         }
-        return objectMapper.readValue(file, new TypeReference<List<Item>>() {});
+        return objectMapper.readValue(file, new TypeReference<>() {
+        });
     }
 
     public void saveAll(List<Item> items) throws IOException {
