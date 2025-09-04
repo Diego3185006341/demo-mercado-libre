@@ -1,5 +1,6 @@
 package com.mercado.libre.demo.controller;
 
+import com.mercado.libre.demo.exception.ItemNotFoundException;
 import com.mercado.libre.demo.model.Item;
 import com.mercado.libre.demo.service.ItemService;
 import io.swagger.v3.oas.annotations.Operation;
@@ -34,6 +35,6 @@ public class ItemController {
     public ResponseEntity<Item> getItemById(@PathVariable String id) throws IOException {
         return itemService.getItemById(id)
                 .map(ResponseEntity::ok)
-                .orElse(ResponseEntity.notFound().build());
+                .orElseThrow(() -> new ItemNotFoundException(id));
     }
 }
